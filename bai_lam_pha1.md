@@ -3,7 +3,7 @@
 - **Mã đề:** 11
 - **Họ tên** Nguyễn Xuân Cường
 - **Lớp:** CNTT1
-- **Link repository:**
+- **Link repository:** https://github.com/Nguyen-Xuan-Cuong/HN-K26-CNTT1_GDWeb_H01
 - **Hệ điều hành (Windows/macOS):**Windows
 - **Trình duyệt dùng để kiểm tra (Chrome/Edge…):**Chrome
 
